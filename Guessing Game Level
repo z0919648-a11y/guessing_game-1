@@ -1,0 +1,10 @@
+sec7
+ret  = 5
+for i in range (3):
+    guess = int(input("Guess the number"))
+
+    if guess == secret:
+        print("you won!")
+        break
+    else:
+        print("try again")     
